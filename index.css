@@ -89,23 +89,23 @@ body{
 .fade.show{
     opacity:1;
     transform:translateY(0);
-    transition:1s ease;
+    transition:.5s ease;
 }
 
 .delay-1.show{
-    transition-delay:.3s;
+    transition-delay:.2s;
 }
 
 .delay-2.show{
-    transition-delay:.6s;
+    transition-delay:.4s;
 }
 
 .delay-3.show{
-    transition-delay:.9s;
+    transition-delay:.6s;
 }
 
 .delay-4.show{
-    transition-delay:1.2s;
+    transition-delay:1s;
 }
 
 @media(max-width:768px){
